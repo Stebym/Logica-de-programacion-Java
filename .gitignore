@@ -1,0 +1,16 @@
+# NetBeans IDE files
+**/nbproject/private/
+**/build/
+**/dist/
+**/nbproject/Makefile-*.mk
+**/nbproject/Package-*.bash
+.nb-gradle/
+
+# Java Bytecode
+*.class
+
+# Logs and temp
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
